@@ -15,3 +15,16 @@
 
 ### BEER
 Bottled Guinness (with a bow)
+
+### Languages
+
+C#
+
+### Webapp?
+- web and desktop clients
+- webapp prioritized
+- 
+
+### Action Items
+
+Make document for questions re: project
