@@ -2,16 +2,16 @@
 
 ### Team Roles
 
-*Leader* - Lindsey
+**Leader** - Lindsey
 
-*Strong Coders* - Emilia, Trevor, Domenic, Jesse
+**Strong Coders** - Emilia, Trevor, Domenic, Jesse
 - AI
 - Strong language theory
 
-*English Good* - Sammi, Lindsey, Emilia
+**English Good** - Sammi, Lindsey, Emilia
 - Documentation, Proof reading
 
-*UI* - Sammi
+**UI** - Sammi
 
 ### BEER
 Bottled Guinness (with a bow)
