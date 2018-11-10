@@ -8,7 +8,7 @@
 
 ## Git Resources for the Team
 
-### Terrible ideas in Git
+#### Terrible ideas in Git
 https://www.youtube.com/watch?v=zN1u5xZFFR8
 
 #### Avoiding Git Disasters
