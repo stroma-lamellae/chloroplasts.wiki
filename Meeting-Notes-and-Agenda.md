@@ -1,5 +1,7 @@
 Meeting Notes and Agenda: https://hackmd.io/UrryxDk-S16iGsOkW1m-jQ?both
+
 Git Repo: https://github.com/onyiny-ang/chloroplasts
+
 Zoom: https://zoom.us/j/4409978940
 
 ## April 22
