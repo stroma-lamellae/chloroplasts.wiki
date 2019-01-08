@@ -120,11 +120,11 @@ Trevor | |
 | Sammi | |
 
 
-- [Group Expectations](/Group-Expectations.md) (2 hours)
+- [Group Expectations](onyiny-ang/chloroplasts/wiki/Group-Expectations.md) (2 hours)
     - Agree upon common goals/expectations for the project (workload, marks, availability)
     - Outline guidelines and responsbilities that we will hold each other to
     - Determine some effective ways to address issues
-    [Group Expectation Document](/guidelines.md)
+    [Group Expectation Document](onyiny-ang/chloroplasts/wiki/guidelines.md)
 
 ~~- Details of program and establishing domain experts (15 min)
     - Language (C#, web based?)
