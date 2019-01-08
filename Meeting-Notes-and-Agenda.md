@@ -120,7 +120,7 @@ Trevor | |
 | Sammi | |
 
 
-- [Group Expectations](onyiny-ang/chloroplasts/wiki/Group-Expectations.md) (2 hours)
+- [Group Expectations](onyiny-ang/chloroplasts/wiki/Group-Expectations) (2 hours)
     - Agree upon common goals/expectations for the project (workload, marks, availability)
     - Outline guidelines and responsbilities that we will hold each other to
     - Determine some effective ways to address issues
