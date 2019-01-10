@@ -1,4 +1,4 @@
-**Beware of rebase and reset. After performing either of these commands a `git push --force-with-lease` will be required to update your remote branch and of course, force push can be very dangerous. . .https://stackoverflow.com/questions/33247309/why-is-it-dangerous-to-do-a-force-push-against-a-remote-repository***
+**Beware of rebase and reset. After performing either of these commands a `git push --force-with-lease` will be required to update your remote branch and of course, force push can be very dangerous. . .https://stackoverflow.com/questions/33247309/why-is-it-dangerous-to-do-a-force-push-against-a-remote-repository**
 
 1. Fork the repo
 2. Clone **_your_** fork to a local directory `git clone git@github.com:<your-user-name>/chloroplasts`
