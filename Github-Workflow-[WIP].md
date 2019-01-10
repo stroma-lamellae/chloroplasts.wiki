@@ -10,6 +10,7 @@ git fetch upstream
 git rebase -i upstream/master
 ```
 There may be merge conflicts to resolve
+
 6. Once you have rebased your changes onto the upstream master branch, open a pull request against upstream/master (onyiny-ang/chloroplasts) with a brief description about your contribution.
 7. If you see an open pull request, take a few minutes to look through it and point out any errors (grammatical errors in the comments, logic errors in the code, other errors in the code).
 8. When someone has reviewed your PR, respond to and correct any issues and repeat from point #7.
