@@ -2,7 +2,7 @@
 
 1. Fork the repo
 2. Clone **_your_** fork to a local directory `git clone git@github.com:<your-user-name>/chloroplasts`
-3. Set the upstream to onyiny-ang/chloroplasts `git remote set upstream https://github.com/onyiny-ang/chloroplasts`
+3. Set the upstream to onyiny-ang/chloroplasts `git remote add upstream https://github.com/onyiny-ang/chloroplasts`
 4. hack hack hack hack
 5. Before making a pull request for a feature, bug fix, or other addition to the code base, rebase your code on top of the upstream master branch: 
 ```
