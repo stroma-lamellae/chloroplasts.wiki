@@ -6,6 +6,10 @@
 
 - Writing system software: code comments. http://antirez.com/news/124
 
+- How to Cheat in Computer Science [github](https://github.com/genchang1234/How-to-cheat-in-computer-science-101)
+
+- A Comparison of Plagiarism Detection Tools [pdf](https://pdfs.semanticscholar.org/81de/497e2a2a58dfb1bd4ee9dced5f0c0e009e52.pdf)
+
 ## Git Resources for the Team
 
 #### Terrible ideas in Git
