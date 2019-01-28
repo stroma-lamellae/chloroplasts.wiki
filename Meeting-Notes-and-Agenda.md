@@ -64,10 +64,54 @@ READING WEEK (Possible Remote Meeting)
 | ------ | ----------- |
 |  | |
 
+
 ## January 28
+RM ST 503B
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+| Domenic | | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+Notetaker: Emilia
+Time Keeper: Trevor
+
+**Due date for 2nd Review of Requirements Doc**
+
+- Discuss outstanding issues from the Requirements Document (?)
+- Go through all the comments in the Specification Document
+
+- Open floor -- please fill in with anything else you want to discuss before the meeting!
+
+- Everyone should fix up their respective sections after the meeting and read through the entire document to ensure there aren't any glaring omissions. Aim to be done by Friday but could push it til Monday if we need a final meeting. 
+
+
+### January 25 Scrum Update 
+
+**Due date for 1st Review of Requirements Doc**
+
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - Completed initial review of Introduction <br> - Skimmed entire document and updated Overall description to be mostly consistent, still some kinks to work out|
+Domenic |-Reviewed External Interface Requirements |
+Trevor | - Started intitial review of Introduction <br> - Waiting on access for Reviewing|
+| Emilia |-Completed initial review of Functional Requirements <br> -Realized some more use cases I could add to my part. Hoping to get that up by the EOD Friday. So that at least the second reviewer can see them. <br> -Finished adding inconsistencies found while reviewing Functional Requirements to the Use Cases|
+| Jesse | - Reviewed Use Cases <br> - Replied to comments on Software Features |
+| Sammi |- Met with Lindsey and updated introduction section <br> - commented/suggested edits on both Overall Description and Use Cases |
+
+### January 23 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - Uploaded updated notes <br> - Assigned reviewers and deadlines for Requirements Document <br> - Action item to get an answer from Bockus re: student submission|
+Domenic | |
+Trevor | |
+| Emilia |- Made all necessary changes to the Use Cases <br> - Ready for initial review |
+| Jesse | |
+| Sammi | |
+
 
 ## January 21
 | Present | Absent |
