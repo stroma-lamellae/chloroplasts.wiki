@@ -69,11 +69,11 @@ READING WEEK (Possible Remote Meeting)
 RM ST 503B
 | Present | Absent |
 | ------ | ----------- |
-| Jesse | |
-| Domenic | | 
-| Trevor | | 
-| Lindsey | | 
+| Lindsey | |
+Domenic | |
+Trevor | |
 | Emilia | |
+| Jesse | |
 | Sammi | |
 
 Notetaker: Emilia
