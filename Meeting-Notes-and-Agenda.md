@@ -66,7 +66,6 @@ READING WEEK (Possible Remote Meeting)
 
 
 ## January 28
-RM ST 503B
 | Present | Absent |
 | ------ | ----------- |
 | Lindsey | |
@@ -76,6 +75,7 @@ Trevor | |
 | Jesse | |
 | Sammi | |
 
+RM ST 503B
 Notetaker: Emilia
 Time Keeper: Trevor
 
