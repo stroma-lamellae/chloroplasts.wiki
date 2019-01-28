@@ -96,11 +96,11 @@ Time Keeper: Trevor
 | Team Member | Scrum Entry |
 | ------ | ----------- |
 | Lindsey | - Completed initial review of Introduction <br> - Skimmed entire document and updated Overall description to be mostly consistent, still some kinks to work out|
-Domenic |-Reviewed External Interface Requirements |
-Trevor | - Started intitial review of Introduction <br> - Waiting on access for Reviewing|
-| Emilia |-Completed initial review of Functional Requirements <br> -Realized some more use cases I could add to my part. Hoping to get that up by the EOD Friday. So that at least the second reviewer can see them. <br> -Finished adding inconsistencies found while reviewing Functional Requirements to the Use Cases|
+| Domenic | -Reviewed External Interface Requirements |
+| Trevor | - Started intitial review of Introduction <br> - Waiting on access for Reviewing|
+| Emilia | -Completed initial review of Functional Requirements <br> -Realized some more use cases I could add to my part. Hoping to get that up by the EOD Friday. So that at least the second reviewer can see them. <br> -Finished adding inconsistencies found while reviewing Functional Requirements to the Use Cases |
 | Jesse | - Reviewed Use Cases <br> - Replied to comments on Software Features |
-| Sammi |- Met with Lindsey and updated introduction section <br> - commented/suggested edits on both Overall Description and Use Cases |
+| Sammi | - Met with Lindsey and updated introduction section <br> - commented/suggested edits on both Overall Description and Use Cases |
 
 ### January 23 Scrum Update 
 | Team Member | Scrum Entry |
