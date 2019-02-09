@@ -59,11 +59,90 @@ READING WEEK (Possible Remote Meeting)
 | ------ | ----------- |
 |  | |
 
-## February 4
+### February 15 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | |
+Domenic | |
+Trevor | |
+| Emilia | |
+| Jesse | |
+| Sammi | |
+
+### February 13 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | |
+Domenic | |
+Trevor | |
+| Emilia | |
+| Jesse | |
+| Sammi | |
+
+## February 11
+RM ST 503B
 | Present | Absent |
 | ------ | ----------- |
 |  | |
+- Details of program and establishing domain experts (15 min)
+    - Language (C#, web based?)
+    - Storage/Repo
+    - Tools to parse and identify similar code
+    - etc?
 
+### February 8 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | |
+Domenic | |
+Trevor | |
+| Emilia | |
+| Jesse | |
+| Sammi | |
+
+RM ST 503A
+Notetaker: Jesse  https://hackmd.io/aIs_leUWQlW2fJVuR36AGw
+Time Keeper: Emilia
+
+- Coding phase discussion
+- [Hashing out the Client/Processing Server](https://hackmd.io/9cxPletUTRa7kCRYGWk6-A)
+- Reading Week plan for meetings
+
+### February 6 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - haven't done anything for 4F00 since handing in the req doc. <br> - will start looking into algorithms/thinking of ways to break up stage 2 tomorrow |
+Domenic | |
+Trevor | |
+| Emilia | |
+| Jesse | |
+| Sammi | |
+
+# ---* FEBRUARY 5th SUBMISSION 1 DUE *---
+
+## February 4
+
+Meeting Cancelled, Requirements Document v1  Submitted
+
+### February 1 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - Made formatting edits to the final edit and responded to all trivally fixable comments <br> - Once the other comments are addressed, I'm pretty much at LGTM |
+Domenic | - Did my final review of the specifiations document |
+Trevor | |
+| Emilia | - Went through the specification document |
+| Jesse | |
+| Sammi |- Added sentence about Hook being a competitor to MOSS in the Project Scope <br> - Completed read through of RS document|
+
+### January 30 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - Haven't done much yet. Will start looking over the document tomorrow|
+Domenic | - Made my changes to Non-Functional Requirements |
+Trevor | |
+| Emilia |- Added the last Use Case (Export/Import Archived Submisions) |
+| Jesse | |
+| Sammi | |
 
 ## January 28
 | Present | Absent |
