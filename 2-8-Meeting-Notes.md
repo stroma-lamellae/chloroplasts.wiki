@@ -1,1 +1,1 @@
-https://hackmd.io/aIs_leUWQlW2fJVuR36AGw
+Meeting notes [here](https://hackmd.io/aIs_leUWQlW2fJVuR36AGw)
