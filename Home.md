@@ -1,3 +1,19 @@
-Welcome to the chloroplasts wiki!
+# Welcome to the chloroplasts wiki!
 
 [Meeting Notes + Agenda](Meeting-Notes-and-Agenda)
+
+## Weekly meeting notes
+
+- [October 2018](10-24-2018-Meeting-Notes)
+
+- [January 14 2019](01-14-Meeting-Notes)
+
+- [January 28 2019](01-28-Meeting-Notes)
+
+- [February 8 2019](02-08-2019-Meeting-Notes)
+
+    - [Client Server - Processing Server Communication](Client-Server-Portal-and-Processing-Server-Communication-and-Functionality)
+
+- [February 11 2019](02-11-2019-Meeting-Notes)
+
+- [February 19 2019](02-19-2019-Meeting-Notes)
