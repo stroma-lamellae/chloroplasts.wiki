@@ -2,6 +2,14 @@
 
 [Meeting Notes + Agenda](Meeting-Notes-and-Agenda)
 
+[Group Expectations](Group-Expectations-Document)
+
+## Resources
+
+[Git workflow](Github-Workflow-[WIP])
+
+[Algorithm Research, Git Info, Miscellaneous](Resources)
+
 ## Weekly meeting notes
 
 - [October 2018](10-24-2018-Meeting-Notes)
