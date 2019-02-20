@@ -52,32 +52,73 @@ Zoom: https://zoom.us/j/4409978940
 | ------ | ----------- |
 |  | |
 
-## February 18
-READING WEEK (Possible Remote Meeting)
-## February 11
+RM ST 503B
+Time Keeper: Lindsey
+Note taker: Sammi
+
+- Demo of Client server/portal and processing server preliminary communication
+- update on scrubbing script (Emilia)
+- update on UI mock ups (Sammi)
+- update on file hierachy script (Sammi)
+- update on plagiarism algorithm research (Dom + Lindsey)
+- update on client server/portal progress (Jesse + Trevor)
+
+### February 22 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey ||
+Domenic | |
+Trevor | |
+| Emilia | |
+| Jesse | |
+| Sammi | |
+
+## February 19
+
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+| Domenic | | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+Time Keeper: Dom
+Note taker: Lindsey
+Zoom Meeting 6:30pm - 8:30pm: https://zoom.us/j/4409978940
+
+- Demo from processing server team
+- Demo from client server and client portal team
+- Discussion of next steps
+    - algorithms for scrubbing
+    - algorithms for plagiarism detection
+    - xml generation
+
+- Decide on Deliverables for phase 2 of development
+
 
 ### February 15 Scrum Update 
 | Team Member | Scrum Entry |
 | ------ | ----------- |
-| Lindsey | |
+| Lindsey | - met with Dom & Emilia to go over the processing server design  <br> - merged Dom's PR|
+Domenic | |
+Trevor | - Generated project for client portal<br>- forked repo |
+| Emilia | - Met with Lindsey and Dom to go over the processing server design <br> - Went through the Processing Server code individually to gain full understanding|
+| Jesse | |
+| Sammi | |
+
+
+### February 13 Scrum Update 
+| Team Member | Scrum Entry |
+| ------ | ----------- |
+| Lindsey | - set up git repo and issues and some other administrivia that I don't remember <br> - reviewed Dom's PR|
 Domenic | |
 Trevor | |
 | Emilia | |
 | Jesse | |
 | Sammi | |
 
-### February 13 Scrum Update 
-| Team Member | Scrum Entry |
-| ------ | ----------- |
-| Lindsey | |
-Domenic | |
-Trevor | |
-| Emilia | |
-| Jesse | |
-| Sammi | |
 
 ## February 11
 RM ST 503B
