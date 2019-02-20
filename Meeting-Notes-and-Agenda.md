@@ -53,7 +53,9 @@ Zoom: https://zoom.us/j/4409978940
 |  | |
 
 RM ST 503B
+
 Time Keeper: Lindsey
+
 Note taker: Sammi
 
 - Demo of Client server/portal and processing server preliminary communication
@@ -85,7 +87,9 @@ Trevor | |
 | Sammi | |
 
 Time Keeper: Dom
+
 Note taker: Lindsey
+
 Zoom Meeting 6:30pm - 8:30pm: https://zoom.us/j/4409978940
 
 - Demo from processing server team
