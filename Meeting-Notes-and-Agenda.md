@@ -124,13 +124,28 @@ Trevor | |
 | Sammi | |
 
 
-## February 11
-RM ST 503B
+### February 11
+
 | Present | Absent |
 | ------ | ----------- |
-|  | |
-- Details of program and establishing domain experts (15 min)
-    - Language (C#, web based?)
+| Jesse | |
+| Domenic | | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+RM ST 503B
+
+Notetaker: Dom 
+
+Time Keeper: Jesse
+
+- Confirm Reading Week plan for meetings (Monday over Zoom tentatively 8:30pm) <2 min
+- Revisit [Hashing out the Client/Processing Server](https://hackmd.io/9cxPletUTRa7kCRYGWk6-A) ~30-45 min
+- Detail next steps (ie. hashout basic structure to work within) ~15-20min
+- Confirm details of program
+    - Language (C#, web based (Angular?)?)
     - Storage/Repo
     - Tools to parse and identify similar code
     - etc?
