@@ -10,6 +10,8 @@
 
 - A Comparison of Plagiarism Detection Tools [pdf](https://pdfs.semanticscholar.org/81de/497e2a2a58dfb1bd4ee9dced5f0c0e009e52.pdf)
 
+- A tree-based conceptual matching for plagiarism detection [pdf](https://ieeexplore.ieee.org/document/6634003)
+
 ## Git Resources for the Team
 
 #### Terrible ideas in Git
