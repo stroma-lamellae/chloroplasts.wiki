@@ -12,6 +12,8 @@
 
 - A tree-based conceptual matching for plagiarism detection [pdf](https://ieeexplore.ieee.org/document/6634003)
 
+- A Source Code Similarity System for Plagiarism Detection [pdf](https://www.semanticscholar.org/paper/A-Source-Code-Similarity-System-for-Plagiarism-Duric-Gasevic/4259b65e4073b66ee5cc94da3a667c44c874d0a4)
+
 ## Git Resources for the Team
 
 #### Terrible ideas in Git
