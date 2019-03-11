@@ -1,0 +1,11 @@
+## Notes from March 4th
+- Sammi presents her mockups for the client portal
+-  Discussion on wether or not we are required to manages submission of assignments
+    - No but allow facilities to integrate with the software
+- Discussion on how results are displayed
+- Emilia talks about file hierarchy
+    - Trevor needs to make model for db
+- Discuss xml format
+- How to return xml 
+- viewed antlr
+- Discussed files we eed to send to bockus
