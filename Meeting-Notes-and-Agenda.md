@@ -42,29 +42,109 @@ Zoom: https://zoom.us/j/4409978940
 | ------ | ----------- |
 |  | |
 
+RM ST 503B
+Time Keeper: Trevor
+Note taker: Emilia
+
+- Some implementation of UI mock up (Jesse+Trevor)
+- Updated view results page for review (Sammi)
+- tables. Mapping for hash values (Trevor)
+- Think about SRS update [Request Form](http://www.cosc.brocku.ca/~bockusd/4f00/Change-Request-Form.docx), [Logging Template](http://www.cosc.brocku.ca/~bockusd/4f00/Change-Request-Log-Template.docx)
+- Code: Bring out your code for testing (Everyone)
+- pipeline scrub -> client server -> processing server -> client server (Emilia, Jesse, Trevor, Domenic, Lindsey)
+- plagiarism algorithm (Lindsey, Domenic)
+
+
+### March 8 Scrum on Zoom @ 5:00
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| | Trevor | 
+| Lindsey | | 
+| | Emilia |
+| Sammi | |
+
+
+### March 6 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+|  |Lindsey | 
+| Emilia | |
+| Sammi | |
+
+
 ## March 4
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+RM ST 503B
+Time Keeper: Sammi
+Note taker: Trevor
+
+- update on UI mock ups (Sammi) :sparkles: 
+- update on file hierachy script (Emilia) - awaiting the tables :sparkles: 
+- pipeline of scrubber, client server/client portal, processing server, client server/portal should work for test files DEMO? (Emilia, Jesse, Trevor, Domenic, Lindsey) :yellow_heart: 
+- plagiarism algorithm (MOSS like whatever we can put together in a week) :seedling: 
+- authentication + file uploading + minimal structure--website in the 80s :dancers: :tada:
+- :cry: 
+
+### February 27 Scrum on Zoom
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|| Domenic  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+- Emilia: Where does database input go?
+    - Jesse: Trevor's branch [client portal set up branch](https://github.com/tvand08/chloroplasts/tree/client-portal-setup/hook_system/client)
+    - Database is up but doesn't have the appropriate table. Trevor and Jesse will make it
+    - Emilia will make a PR when table is up
+- Lindsey + Domenic trudging along with the plagiarism algorithm and documenting ideas [here](https://hackmd.io/JVilcm1ETTaeCxStgO8fRg?both)
+    - got a tip from Cody about [Antlr](https://github.com/antlr/)
+- Sammi will make the UI look pretty :sparkling_heart: :sparkles: 
 
 ## February 25
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+| Domenic | | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
 
 RM ST 503B
-
 Time Keeper: Lindsey
-
 Note taker: Sammi
 
 - Demo of Client server/portal and processing server preliminary communication
 - update on scrubbing script (Emilia)
-- update on UI mock ups (Sammi)
-- update on file hierachy script (Sammi)
-- update on plagiarism algorithm research (Dom + Lindsey)
-- update on client server/portal progress (Jesse + Trevor)
+    --> should then names come from a class list or a database?
+    --> when/who should the database be updated? (new student)
+- update on security (2 min)
+    - bcrypt - internal hashing algorithm
+        - salts before input to hashing algorithm
+        - simpler table in database
+        - client/server configurations
+- update on plagiarism algorithm research (Dom + Lindsey) (5 min)
+    - Domenic + Lindsey will look for coding samples for testing. [Idea Doc](https://hackmd.io/JVilcm1ETTaeCxStgO8fRg)
+    - by Friday client server group will have scrubbed zipped files for processing server
 
+- update on client server/portal progress (Jesse + Trevor) (10 min)
+     
 ### February 22 Scrum Update 
 | Team Member | Scrum Entry |
 | ------ | ----------- |
