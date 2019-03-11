@@ -95,7 +95,7 @@ Time Keeper: Sammi
 
 Note taker: Trevor
 
-- update on UI mock ups (Sammi) :sparkles: 
+- update on [UI mock ups](https://www.figma.com/file/vg5lxezj4kpT8iSb2jmPjC/Hook?node-id=3396%3A3107) (Sammi) :sparkles: 
 - update on file hierachy script (Emilia) - awaiting the tables :sparkles: 
 - pipeline of scrubber, client server/client portal, processing server, client server/portal should work for test files DEMO? (Emilia, Jesse, Trevor, Domenic, Lindsey) :yellow_heart: 
 - plagiarism algorithm (MOSS like whatever we can put together in a week) :seedling: 
