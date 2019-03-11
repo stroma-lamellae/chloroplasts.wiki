@@ -43,7 +43,9 @@ Zoom: https://zoom.us/j/4409978940
 |  | |
 
 RM ST 503B
+
 Time Keeper: Trevor
+
 Note taker: Emilia
 
 - Some implementation of UI mock up (Jesse+Trevor)
@@ -88,7 +90,9 @@ Note taker: Emilia
 | Sammi | |
 
 RM ST 503B
+
 Time Keeper: Sammi
+
 Note taker: Trevor
 
 - update on UI mock ups (Sammi) :sparkles: 
@@ -127,7 +131,9 @@ Note taker: Trevor
 | Sammi | |
 
 RM ST 503B
+
 Time Keeper: Lindsey
+
 Note taker: Sammi
 
 - Demo of Client server/portal and processing server preliminary communication
