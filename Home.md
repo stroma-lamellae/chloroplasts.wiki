@@ -8,7 +8,7 @@
 
 [Git workflow](Github-Workflow-[WIP])
 
-[Setting Up Python as a Service with HTTPS](Installing HTTPS and running python as a service on Ubuntu)
+[Setting Up Python as a Service with HTTPS](Installing-HTTPS-and-running-python-as-a-service-on-Ubuntu)
 
 [Algorithm Research, Git Info, Miscellaneous](Resources)
 
