@@ -1,4 +1,4 @@
-## This example was based on using a Django Project on Apache but should be similar for running a normal project on WSGI. 
+# This example was based on using a Django Project on Apache but should be similar for running a normal project on WSGI. 
 
 ## How to get Secure - Written by the co-op.
 
