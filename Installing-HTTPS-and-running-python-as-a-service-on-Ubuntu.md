@@ -1,6 +1,58 @@
-# This example was based on using a Django Project on Apache but should be similar for running a normal project on WSGI. 
+# Part 1. Defeating The WSGI Overlords
 
-## How to get Secure - Written by the co-op.
+1. **Install Apache/ WSGI Library**
+```
+sudo apt-get update
+sudo apt-get install apache2 libapache2-mod-wsgi-py3
+sudo a2enmod wsgi 
+```
+2. **Change Apache's listening ports**
+
+add a line in `/etc/apache2/ports.conf` under `Listen 80` that states the port you'd like to listen on. For example to run a service on port 3000 add the line `Listen 3000`.
+
+2. 5  **If there isn't an empty static and templates folder in the `Src` folder make them here**
+
+3. **Create Apache Site**
+
+Use your favorite text editor to create the following `/etc/apache2/sites-available/app.conf`. The following should be entered into the file. 
+```
+<VirtualHost *:{Port}>
+		ErrorLog /home/4F00/DevChloroplasts/error.log
+		LogLevel info
+		CustomLog /home/4F00/DevChloroplasts/access.log combined
+
+		Alias /static /home/4F00/DevChloroplastsSrc/static
+		<Directory /home/4F00/DevChloroplasts/Src/static>
+			<RequireAll>		
+				Require all granted
+			</RequireAll>
+		</Directory>
+
+		<Directory /home/4F00/DevChloroplasts>
+			<Files app.wsgi>
+				<RequireAll>
+					Require all granted
+				</RequireAll>
+			</Files>
+		</Directory>
+
+		WSGIDaemonProcess myproject python-path=/home/4F00/DevChloroplasts python-home=/home/4F00/DevChloroplasts/Src/env
+		WSGIProcessGroup myproject
+		WSGIScriptAlias / /home/4F00/DevChloroplasts/app.wsgi
+</VirtualHost>
+
+```
+Replace `/home/4F00/DevChloroplasts` with where ever you are putting the processing code.
+
+Then run `sudo a2ensite app` to have Apache enable the site.
+
+4. **Cleanup**
+
+Make sure you give the user `www-data` permission to r/w/x to where you want to store the Results and Queue or else things will break.
+
+Lastly restart Apache to start your service `sudo service apache2 restart`
+
+## How to install HTTPS
 
 ### firstly run the following bash commands
 ```
