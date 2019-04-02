@@ -52,7 +52,7 @@ Make sure you give the user `www-data` permission to r/w/x to where you want to 
 
 Lastly restart Apache to start your service `sudo service apache2 restart`
 
-## How to install HTTPS
+# Installing HTTPS
 
 ### firstly run the following bash commands
 ```
