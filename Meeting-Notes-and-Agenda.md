@@ -22,39 +22,267 @@ Zoom: https://zoom.us/j/4409978940
 | ------ | ----------- |
 |  | |
 
+
 ## April 1
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+RM ST 503B
+
+Time Keeper: Dom
+
+Note taker: Lindsey
+
+**30-45 min**
+
+- [Debrief/Midproject Retro](https://hackmd.io/O7gx-UyzQeSibZdGu90XBQ?both) (this is not a blame and shame. The focus is on events in the last iteration and not the people.) 
+    - What happened in the last iteration 
+        - what Specific, Measurable, Attainable, Realistic/Relevant, Timely (SMART) goals did we achieve?
+        - what goals did we miss
+        - 
+    - What would we like to celebrate/remember/…
+    - What areas need improvement?
+    - What do we have the energy to improve in the next two weeks?
+    - Appreciations (take a few minutes to share something that you really appreciate that someone else on the team did.)
+
+**10 min**
+- [Stage 3 Planning](http://www.cosc.brocku.ca/~bockusd/4f00/Stage3_18w.html) :poop::boom::
+- New Issues: 
+    - https://github.com/stroma-lamellae/chloroplasts/issues/80
+    - https://github.com/stroma-lamellae/chloroplasts/issues/79
+    - https://github.com/stroma-lamellae/chloroplasts/issues/76
+    - Client Team:
+        - Portal for test submission
+        - Channel for sending to processor
+        - Display Results
+            - After the meeting, has our plan for this changed?
+    - Processing Team:
+        - Get the damn thing working for .java, .cpp, .c
+        - Return degree of similarity/file (?)
+        - Potential redesign of results xml/process in coordination with client team
+            - disregard header files?
+    - Testing (travis, test files, pytest, npm)
+    - Make Issues associated with these
+
+**30 min**
+Potentially need time to discuss redesign of results (depending on how Friday goes)
+
+
+### March 29 Scrum on Zoom @ 5:00
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+Follow up and todos from meeting with Bockus:
+
+Need: Test page that links directly to engine--no need to be on server
+
+Big issues with potential changes: Results
+
+Results:
+    - Pad results with 
+    - show the whole file
+
+
+Prepare for [retro](https://hackmd.io/UrryxDk-S16iGsOkW1m-jQ?both#April-1) on Monday
+
+
+### March 27 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+- (Emilia) Drag and dropping files Questions
+    - Jesse: No folder for new hook job (unless it's full of exclusions)
+    - Sammi: Folder was intended for submissions
+    - Emilia: Portal will have them so why do we even have drag and drop?
+    - Sammi will change the submission upload mock up file to reflect what we talked about
+- put backend together :crystal_ball: 
+- print evolution of UI (Sammi)
+- Follow up on Travis :construction_worker: 
+- c++ plagiarism
+- pytest :snake: 
+- PRESENTATION PREP [10%](http://www.cosc.brocku.ca/~bockusd/4f00/Stage2_18w.html) :arrow_heading_up:
+- [Presentation slides](https://docs.google.com/presentation/d/1W1E89FTxoZXmKt5Y6uHeAFbaigF2uJEKtEhxYHZtOCM/edit?usp=sharing)
+- Meet tomorrow at 11 JBlock and see what happens.
+- dress code? 
+
+
+### March 26
+| Present | Absent |
+| ------ | ----------- |
+| Domenic|  | 
+| Trevor | | 
+| Lindsey | | 
+
+ Auth for submit/request post
+  - encrypt licence key when licence is first entered into the database
+  - licence in the header
+ 
+ XML:
+ - if results don't exist "here's an empty result"
+ - if results don't have plagiarism "no results"
+ - returning json: 
+     - empty results
+     - status (completed)
+ - new table in database for jobs/userid
+ - sanitize job ids (python uuid4) check for valid jobID (along with user and email) otherwise 403
+
+Databases:
+- postgres
+
+Email:
+- smtp ftw
 
 ## March 25
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| | Jesse |
+| | Domenic | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+RM ST 503B
+Time Keeper: Jesse
+Note taker: Dom
+
+- Write up changelog (Sammi) Will show the log and request forms for review
+    - ideas for test suite
+        - TREVOR HAS AN [IDEA](https://hackmd.io/uKlEjnDkQ0KWobFrLuxaTg)! (and it's very good!)
+        - Please fill out your test cases
+
+ 
+
+
+We didn't even get to these :cry: 
+- put backend together :crystal_ball: 
+- print evolution of UI (Sammi)
+- Follow up on Travis :construction_worker: 
+- c++ plagiarism
+- pytest :snake: 
+- PRESENTATION PREP [10%](http://www.cosc.brocku.ca/~bockusd/4f00/Stage2_18w.html) :arrow_heading_up: 
+
+### March 22 Scrum on Zoom @ 5:00
+| Present | Absent |
+| ------ | ----------- |
+| | Jesse |
+| | Domenic | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+Jesse + Dom will be away
+
+- directory issue (Emilia)
+- authentication issue (Trevor)
+- 
+
+### March 20 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+- 
+
 
 ## March 18 
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+
+RM ST 503B
+Time Keeper: Emilia
+Note taker: Jesse - [Notes Here](https://hackmd.io/pAI89PcEQKuUsImZ3m4eDw)
+
+- Pipeline working end to end (client server will scrub, package, submit and send. Processing server (plagiarism?) will return some kind of result) (Jesse) :sparkles: 
+- Some UI (Jesse, Trevor, Emilia) 
+    - names on side bar of UI mock up not very good UX
+    - list of todos for client team
+- Dashboard Page will be working (Emilia) :tada:
+- SASS style sheets (Sammi) :+1: 
+- Write up changelog (Sammi) :notebook: 
+- Test Harness (Lindsey) :heavy_check_mark: 
+    - travis needs tests that actually test things
+- Plagiarism for Java working end to end (Domenic + Lindsey) :checkered_flag: 
+
+
+
+### March 15 Scrum on Zoom @ 5:00
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+### March 13 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+- Jesse is working on a bug in the pipeline
+- Sammi reconsider he search bar--issue for next meeting
+- mockup for the class list (Sammi)
+- Set up Travis CI to run test jobs on project (Lindsey)
 
 ## March 11
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
 
 RM ST 503B
-
 Time Keeper: Trevor
-
 Note taker: Emilia
 
-- Some implementation of UI mock up (Jesse+Trevor)
-- Updated view results page for review (Sammi)
-- tables. Mapping for hash values (Trevor)
+- Some implementation of ~~UI mock up~~ client server/portal (Jesse+Trevor)
+- Updated view results page for review (Sammi) :sparkles: 
+- tables. Mapping for hash values (Trevor) :chart: 
 - Think about SRS update [Request Form](http://www.cosc.brocku.ca/~bockusd/4f00/Change-Request-Form.docx), [Logging Template](http://www.cosc.brocku.ca/~bockusd/4f00/Change-Request-Log-Template.docx)
-- Code: Bring out your code for testing (Everyone)
-- pipeline scrub -> client server -> processing server -> client server (Emilia, Jesse, Trevor, Domenic, Lindsey)
-- plagiarism algorithm (Lindsey, Domenic)
+- Code: Bring out your code for testing (Everyone) :100:  - merge files asap
+- pipeline scrub -> client server -> processing server -> client server (Emilia, Jesse, Trevor, Domenic, Lindsey) :toilet: 
+- plagiarism algorithm (Lindsey, Domenic) :dancers: 
 
 
 ### March 8 Scrum on Zoom @ 5:00
