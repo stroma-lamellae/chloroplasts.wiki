@@ -63,11 +63,11 @@ Debrief/Midproject Retro
 
     - Emilia is the MVP for learning Angular :sparkles: 
     - Trevor is the MVP for being the Angular guru :sparkles: 
-    - Trevor is the MVP for testing out travis that one time
-    - Sammi for UI mock ups that rock 
-    - Dom + Lindsey for the processing server
-    - Lindsey for proof reading the SRS document and being a good project leader
-    - Jesse for getting the pipeline working
-    - Domenic for iterating on the plagiarism algorithm (shoutout to Dr. Aiken at Stamford)
+    - Trevor is the MVP for testing out travis that one time :sparkles: 
+    - Sammi for UI mock ups that rock :sparkles: 
+    - Dom + Lindsey for the processing server :sparkles: 
+    - Lindsey for proof reading the SRS document and being a good project leader :sparkles: 
+    - Jesse for getting the pipeline working :sparkles: 
+    - Domenic for iterating on the plagiarism algorithm (shoutout to Dr. Aiken at Stamford) :sparkles: 
     - Everyone is awesome :tada: 
     - Shout out to Cody for the Antlr intro :racehorse: :ant: 
