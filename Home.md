@@ -4,6 +4,8 @@
 
 [Group Expectations](Group-Expectations-Document)
 
+[Mid Project Retro](Mid-Project-Retro)
+
 ## Resources
 
 [Git workflow](Github-Workflow-[WIP])
