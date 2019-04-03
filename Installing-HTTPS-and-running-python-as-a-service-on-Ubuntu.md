@@ -139,6 +139,8 @@ sudo systemctl restart apache2
 ```
 Congrats on stopping them peeping toms from eaves dropping on your packets :+1: Just watch out for that MITM :neckbeard: 
 
+Oh and one last thing, the Certs expire 1 year from the day they're generated. So mark your calendars.
+
 # Installing HTTPS (With a FQDN)
 
 ### firstly run the following bash commands
