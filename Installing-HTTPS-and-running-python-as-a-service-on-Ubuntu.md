@@ -52,6 +52,93 @@ Make sure you give the user `www-data` permission to r/w/x to where you want to 
 
 Lastly restart Apache to start your service `sudo service apache2 restart`
 
+# Installing HTTPS (W/O a FQDN)
+`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt`
+
+Create the public key and private key.
+
+Create this file with this text `/etc/apache2/conf-available/ssl-params.conf`
+```
+SSLCipherSuite EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH
+SSLProtocol All -SSLv2 -SSLv3 -TLSv1 -TLSv1.1
+SSLHonorCipherOrder On
+Header always set X-Frame-Options DENY
+Header always set X-Content-Type-Options nosniff
+
+SSLOptions +StrictRequire
+```
+
+modify your app.conf file to this
+```
+<IfModule mod_ssl.c>
+<VirtualHost *:3000>
+	# The ServerName directive sets the request scheme, hostname and port that
+	# the server uses to identify itself. This is used when creating
+	# redirection URLs. In the context of virtual hosts, the ServerName
+	# specifies what hostname must appear in the request's Host: header to
+	# match this virtual host. For the default virtual host (this file) this
+	# value is not decisive as it is used as a last resort host regardless.
+	# However, you must set it for any further virtual host explicitly.
+	#ServerName www.example.com
+
+	#ServerAdmin admin@facialstats.com
+
+	# Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
+	# error, crit, alert, emerg.
+	# It is also possible to configure the loglevel for particular
+	# modules, e.g.
+	#LogLevel info ssl:warn
+
+	ErrorLog /home/4F00/DevChloroplasts/error.log
+	LogLevel info
+	CustomLog /home/4F00/DevChloroplasts/access.log combined
+
+	# For most configuration files from conf-available/, which are
+	# enabled or disabled at a global level, it is possible to
+	# include a line for only one particular virtual host. For example the
+	# following line enables the CGI configuration for this host only
+	# after it has been globally disabled with "a2disconf".
+	#Include conf-available/serve-cgi-bin.conf
+
+	SSLCertificateFile /etc/ssl/certs/apache-selfsigned.crt
+	SSLCertificateKeyFile /etc/ssl/private/apache-selfsigned.key
+	#Include /etc/apache2/conf-available/ssl-params.conf
+	#Include /etc/apache2/conf-available/options-ssl-apache.conf
+	ServerName 38.117.92.164
+	#ServerAlias Hook
+
+	Alias /static /home/4F00/DevChloroplasts/Src/static
+	<Directory /home/4F00/DevChloroplasts/Src/static>
+		<RequireAll>		
+			Require all granted
+		</RequireAll>
+	</Directory>
+
+	<Directory /home/4F00/DevChloroplasts>
+		<Files app.wsgi>
+			<RequireAll>
+				Require all granted
+			</RequireAll>
+		</Files>
+	</Directory>
+
+	WSGIDaemonProcess myproject python-path=/home/4F00/DevChloroplasts python-home=/home/4F00/DevChloroplasts/Src/env
+	WSGIProcessGroup myproject
+	WSGIScriptAlias / /home/4F00/DevChloroplasts/app.wsgi
+
+</VirtualHost>
+</IfModule>
+```
+
+Then run the following commands
+```
+sudo a2enmod ssl
+sudo a2enmod headers
+sudo a2enconf ssl-params
+sudo systemctl restart apache2
+```
+Congrats on stopping them peeping toms from eaves dropping on your packets :+1: Just watch out for that MITM :neckbeard: 
+
 # Installing HTTPS (With a FQDN)
 
 ### firstly run the following bash commands
