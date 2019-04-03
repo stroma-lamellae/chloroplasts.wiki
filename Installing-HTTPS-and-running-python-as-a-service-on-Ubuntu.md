@@ -21,7 +21,7 @@ Use your favorite text editor to create the following `/etc/apache2/sites-availa
 		LogLevel info
 		CustomLog /home/4F00/DevChloroplasts/access.log combined
 
-		Alias /static /home/4F00/DevChloroplastsSrc/static
+		Alias /static /home/4F00/DevChloroplasts/Src/static
 		<Directory /home/4F00/DevChloroplasts/Src/static>
 			<RequireAll>		
 				Require all granted
