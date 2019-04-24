@@ -6,7 +6,7 @@
 
 [Mid Project Retro](Mid-Project-Retro)
 
-[Test Suite](Test-Suite)
+[Test Suite](docs/hook-test-suite.pdf "Test Suite")
 
 ## Resources
 
