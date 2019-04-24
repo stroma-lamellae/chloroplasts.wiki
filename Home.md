@@ -6,6 +6,8 @@
 
 [Mid Project Retro](Mid-Project-Retro)
 
+[Test Suite](Test-Suite)
+
 ## Resources
 
 [Git workflow](Github-Workflow-[WIP])
