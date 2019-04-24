@@ -8,6 +8,8 @@
 
 [Test Suite](docs/hook-test-suite.pdf "Test Suite")
 
+[Mock Ups](docs/hook-mockups.pdf "Mock ups")
+
 ## Resources
 
 [Git workflow](Github-Workflow-[WIP])
