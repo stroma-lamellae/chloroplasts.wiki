@@ -7,20 +7,280 @@ Git Repo: https://github.com/onyiny-ang/chloroplasts
 
 Zoom: https://zoom.us/j/4409978940
 
-## April 22
+# ---* April 26th FINAL PRESENTATION *---
+
+## April 24 9:00am!
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+|Jesse  | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+
+RM ST 238
+Time Keeper: Trevor
+Note taker: Emilia
+
+
+
+### April 22nd Scrum on Zoom @ 8pm
+| Present | Absent |
+| ------ | ----------- |
+|Jesse  | |
+|Domenic |  | 
+|  | Trevor| 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+
+Dom: how does the scrubbing script get built into the client server? 
+- maybe it doesn't?
+- Jesse is going to look into it!
+
+Friday Deadline:
+Dom: :+1:
+Sam: not sure about "Theory of Operation" maybe this means the lifecycle from login to job results?
+Lindsey: Will talk to Bockus about ^ and Github 
+Emilia: Upload page is next, hopefully done tomorrow. Hopefully Trevor started view submissions. . .?
+Jesse: :+1:
+
+## Github is confirmed :+1: 
+
+
+
+
+### April 17 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+|Jesse  | |
+| | Domenic | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+Talk about specifics of the Demo on Wednesday and flesh out todos for client + server teams based on that
+
+#### Documentation Heads:
+- Sammi: Presentation
+- Dom: Installation manual
+- Lindsey: User Manual + Technical Specification (with Trevor)
 
 ## April 15
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+|Jesse  | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+
+RM ST 503B
+Time Keeper: Sammi
+Note taker: Trevor
+
+### By Tomorrow:
+- Sammi submit test set 6 and update readme
+- server side have email notify TA
+- Client side: Loading ... for result
+- server side or client side figure out what is going on with your line numbers and percentages
+
+Later
+- estimate processing time sometimes breaks and I don't know why
+- change criteria of match to prioritize # of lines rather than percentages
+- threshold (below 10% remove)
+- estimated completion date
+- status
+
+### System:
+[Issues](https://github.com/stroma-lamellae/chloroplasts/issues) to address for stage 4
+What's broken :broken_heart: and what can we fix :wrench: 
+[UI](https://hackmd.io/-DYqIMWiQ-qovk6Hs0H8ZA)
+### Deliverables for [Stage 4](http://www.cosc.brocku.ca/~bockusd/4f00/Stage4_18w.html) Division of tasks: :dizzy_face:
+#### Deliverables:
+1. Binder with written documentation, Complete Documentation and anything else you deem appropriate.
+2. Group cover sheet with names of group, include url or CD of project.
+3. Presentation (30 miutes)
+
+#### Division of Tasks:
+**Technical Manual**
+All source code fully documented, in a well prepared sectioned unit of the project binder.
+
+- Installation Manual 
+    - Comprehensive installation and site preparation instructions.
+    - Should include an architecture of entire system and how the s/w is stitched together to work. 
+    - Reflective of the current state of the system.
+    
+- Technical specification documentation and source code documentation.
+    - Maintenance Manual
+        - Issue resolution procedures.
+        - If something technical goes wrong within the s/w how do the maintenance staff resolve the issues.
+        
+- User Manual 
+    - How to use the s/w, interface explanation. 
+    - User support docs, FAQs, online help system etc.
+
+ 
+
+- Presentation (30 min)
+~ this can wait until next meeting I think ~
+    - A power point presentation
+    - A brief history of your work.
+    - How the Engine works.
+    - Theory of operation
+    - How the Front End Interfaces with the Engine.
+    - Final Project Demo.
+Be sure to test your Demo and make sure it works. That is part of the preparedness. (Backup recording)
+
+
+# ---* April 12th SUBMISSION 3 DUE *---
+
+[#55](https://github.com/stroma-lamellae/chloroplasts/issues/55), [#79](https://github.com/stroma-lamellae/chloroplasts/issues/79), [#80](https://github.com/stroma-lamellae/chloroplasts/issues/80), [#81](https://github.com/stroma-lamellae/chloroplasts/issues/81), [#82](https://github.com/stroma-lamellae/chloroplasts/issues/82) 
+
+### April 10
+| Present | Absent |
+| ------ | ----------- |
+|Jesse  | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+
+Jesse: Issues with setting up the client server--strange dependency issue
+- dotnet core: fluent validation error, will try removing dependency
+- (probably not necessary), hopefully removing it will fix the issue
+
+Trevor: view results is displaying things :dancer: 
+- lines in short bursts
+- Jesse is going to look into compiling the results in a comprehensive way once server is set up
+
+Emilia: 
+- New Hook job :tada: 
+- travis builds :construction_worker: 
+- test page shows the number of matches but doesn't show them side by side
+- Instructions: tomorrow by midnight
+- Write up to be handed by noon
+
+Sammi: 
+- No need to compile code :tada:
+- Please give us access to the tests
+
+Dom:
+- Fix the json for errors
+
+Lindsey:
+- working on unittests for python 
+
+Dom + Lindsey are on call to handle processing server issues that come up
+
 
 ## April 8
 | Present | Absent |
 | ------ | ----------- |
-|  | |
+|Jesse  | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+RM ST 503B
+
+Time Keeper: Lindsey
+
+Note taker: Sammi
+
+- Sammi: Testing set :worried: antlr doesn't do stuff that doesn't compile?? uhohs
+- Jesse: Functionality for the submission should be done by then (Wednesday) :white_check_mark: 
+    - modifications required to accommodate status
+    - make test scrubbing-ish script to organize file structure
+- Emilia: Working on Test page and new hook page
+    - Test page and New Hook job should be done today :tada:
+- Trevor: Fix authentication and view results page
+    - View results almost done
+    - Authentication done last week
+- Dom: Setting up the bullshit server
+    - Done! Woo :poop:
+- Lindsey: Getting parameter tuning working on the algo and fixing bugs, setup of config file
+    - decided the paramils was not practical
+    - bug fixes :bug: 
+- Lindsey + Dom: discuss how to [reorganize results](https://hackmd.io/eRHpoEhITiajH1UO4kLJiw) and settle on a solution
+    - Deal with the remaining issues
+
+### Test Set Format
+
+~~A file called TestSet#, where # is the team number
+Contain 1 sub folder for each program submission.
+These can contain sub folders.
+TestSet# must be a zipped, ie. TestSet#.zip~~
+
+### Results
+False positives: Threshold
+- we should probably have a way to prominently display any matches that have a large amount of plagiarism and make those under the "threshold" less prominent
+
+
+### April 5 Scrum on Zoom @ 5:00
+| Present | Absent |
+| ------ | ----------- |
+|Jesse  | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi |  |
+
+Sammi: file by file breakdown
+Emilia: modify scrubbing script to handle exclusions
+    - New hook job page
+
+Dom: Dom has the status done (?) awaiting push to PR
+Lindsey: Bug squashing
+Dom+Lindsey: focusing on algorithm from now on
+Trevor: Finished fixing up the pages on the navbar waiting for Jesse's PR
+    - Working on view results
+Jesse: Waiting for branch to be merged into master--test page and everything will work once this is merged 
+
+
+### April 3 Scrum on Zoom @ 7:30
+| Present | Absent |
+| ------ | ----------- |
+| Jesse | |
+|Domenic |  | 
+| Trevor | | 
+| Lindsey | | 
+| Emilia | |
+| Sammi | |
+
+- Email will be working by tomorrow (Lindsey) :white_check_mark: 
+- New Hook Job tonight (Emilia)
+- Jesse: Skeleton for the test page for stage 3
+- Jesse has had a lot of roadblocks getting through the pipeline--working on scrubbing script, hopefully done that tonight
+- Sammi: Outline - 30 programs total (~10/language)
+```
+- 1 pair per language (2 x 3 = 6)
+- 1 triple per lanuage ( 3 x 3 = 9)
+- 5 random programs per langauge (5 x 3 = 15)
+30 programs total
+
+Modification Tactics
+    1. Renaming
+        a. Method Renaming
+        b. Variable Renaming
+        c. Class renaming
+        d. Package renaming
+    2. Method Shuffling
+    3. Direct Copy and Paste
+        a. Adding comments within copied code
+    4. Rewriting Code
+    5. Shuffling lines of code
+```
+- Dom: Dom + Lindsey have been working on getting the server up and running
+    - Problem: Figuring out what the results mean in straight xml
+- Trevor: auth is functional on client side :tada: 
+    - fixing routes so they actually go to pages rather than components
+    - will be working on view results
 
 
 ## April 1
