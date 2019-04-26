@@ -44,4 +44,4 @@
 
 - [April 01 2019](04-01-2019-Meeting-Notes)
    
-  - [UI ideas](ui-ideas)
+  - [UI ideas](UI-Ideas)
