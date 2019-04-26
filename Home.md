@@ -12,7 +12,7 @@
 
 ## Resources
 
-[Git workflow](Github-Workflow-[WIP])
+[Git workflow](Github-Workflow)
 
 [Setting Up Python as a Service with HTTPS](Installing-HTTPS-and-running-python-as-a-service-on-Ubuntu)
 
