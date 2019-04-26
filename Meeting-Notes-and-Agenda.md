@@ -49,8 +49,6 @@ Jesse: :+1:
 ## Github is confirmed :+1: 
 
 
-
-
 ### April 17 Scrum on Zoom @ 7:30
 | Present | Absent |
 | ------ | ----------- |
@@ -60,6 +58,7 @@ Jesse: :+1:
 | Lindsey | | 
 | Emilia | |
 | Sammi |  |
+
 Talk about specifics of the Demo on Wednesday and flesh out todos for client + server teams based on that
 
 #### Documentation Heads:
