@@ -81,7 +81,7 @@ modify your app.conf file to this
 	# However, you must set it for any further virtual host explicitly.
 	#ServerName www.example.com
 
-	#ServerAdmin admin@facialstats.com
+	#ServerAdmin admin@server.com
 
 	# Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
 	# error, crit, alert, emerg.
@@ -148,7 +148,7 @@ Oh and one last thing, the Certs expire 1 year from the day they're generated. S
   sudo add-apt-repository ppa:certbot/certbot
   sudo apt-get update
   sudo apt-get install python-certbot-apache
-  sudo certbot --apache -d facialstats.com
+  sudo certbot --apache -d fqdn.com
 ```
 
 This will crash saying there's a duplicate name issues. forget about it and continue.
@@ -186,7 +186,7 @@ then we have to add the lines for django into 000-default-le-ssl.conf in /etc/ap
 
 save and exit that file. Then run the commands
 
-```sudo certbot --apache -d facialstats.com```
+```sudo certbot --apache -d fqdn.com```
     
 It'll ask if you want to reinstall it or renew the certs - enter 1 to reinstall the certs it'll then ask to enter an email address, enter an admin email address then enter 2 for forcing the Apache to redirect to a secure connection this should finish without throwing any errors
 
